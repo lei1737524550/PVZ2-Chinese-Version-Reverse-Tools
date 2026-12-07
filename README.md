@@ -1,9 +1,7 @@
-
 # PVZ2 Tools
 
-[简体中文](#中文) | [English](#english)
-
----
+<details>
+<summary>简体中文</summary>
 
 ## 中文
 
@@ -87,7 +85,9 @@ PVZ2-Tools/
     └── ...
 ```
 
-[返回顶部](#pvz2-tools) | [English](#english)
+[返回顶部](#pvz2-tools)
+
+</details>
 
 ---
 
@@ -173,4 +173,4 @@ PVZ2-Tools/
     └── ...
 ```
 
-[Back to Top](#pvz2-tools) | [简体中文](#中文)
+[Back to Top](#pvz2-tools)
