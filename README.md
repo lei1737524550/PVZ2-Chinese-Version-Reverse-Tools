@@ -1,11 +1,16 @@
 # PVZ2 Tools
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Android%20%2F%20Termux-3C9D50?style=flat-square)
+![PvZ2 CN](https://img.shields.io/badge/PvZ2%20CN-4.1.9%20%2F%204.2.3-blue?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Reverse%20Engineering-8957B5?style=flat-square)
+
 <details>
 <summary>简体中文</summary>
 
 ## 中文
 
-一个面向《Plants vs. Zombies 2》Android 版的 Python 工具集，专注于游戏资源解析、格式转换与玩家数据处理。
+一个面向《植物大战僵尸2》中国版 Android 平台的 Python 逆向工程工具集，专注于游戏资源解析、二进制格式分析、格式转换、资源回包及玩家数据处理。
 
 ### 环境与兼容性
 
@@ -93,7 +98,7 @@ PVZ2-Tools/
 
 ## English
 
-A Python toolkit for the Android version of Plants vs. Zombies 2, focused on game resource analysis, format conversion, and player data processing.
+A Python-based reverse engineering toolkit for the Chinese Android version of Plants vs. Zombies 2 (PvZ2), focused on game resource extraction, binary format analysis, data conversion, resource repackaging, and player data management.
 
 ### Environment and Compatibility
 
